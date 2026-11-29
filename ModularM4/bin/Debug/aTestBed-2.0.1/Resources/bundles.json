@@ -1,0 +1,90 @@
+{
+  "manifest": [
+    {
+      "key": "Attachments_Optics/scope_base_sightmark_wolverine_csr.bundle",
+      "dependencyKeys": [
+        "assets/systems/effects/collimator.bundle",
+        "cubemaps",
+        "shaders",
+        "assets/systems/effects/opticsight/opticsightsmasks.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Weapons_Tavor7/barrel_tavor7_fluted.bundle",
+      "dependencyKeys": [
+        "assets/systems/effects/smoke.bundle",
+        "shaders",
+        "cubemaps"
+      ]
+    },
+    {
+      "key": "Weapons_Tavor7/barrel_tavor7_long.bundle",
+      "dependencyKeys": [
+        "Weapons_Tavor7/barrel_tavor7_std.bundle",
+        "shaders",
+        "cubemaps",
+        "assets/systems/effects/smoke.bundle"
+      ]
+    },
+    {
+      "key": "Weapons_Tavor7/barrel_tavor7_short.bundle",
+      "dependencyKeys": [
+        "Weapons_Tavor7/barrel_tavor7_std.bundle",
+        "shaders",
+        "cubemaps",
+        "assets/systems/effects/smoke.bundle"
+      ]
+    },
+    {
+      "key": "Weapons_Tavor7/barrel_tavor7_std.bundle",
+      "dependencyKeys": [
+        "assets/systems/effects/smoke.bundle",
+        "shaders",
+        "cubemaps"
+      ]
+    },
+    {
+      "key": "Weapons_Tavor7/foregrip_tavor7_handstop.bundle",
+      "dependencyKeys": [
+        "Weapons_Tavor7/weapon_iwi_tavor7_762x51_container.bundle",
+        "shaders",
+        "cubemaps"
+      ]
+    },
+    {
+      "key": "Weapons_Tavor7/handguard_tavor7_manticore_hammerhead.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps"
+      ]
+    },
+    {
+      "key": "Weapons_Tavor7/handguard_tavor7_std.bundle",
+      "dependencyKeys": [
+        "Weapons_Tavor7/weapon_iwi_tavor7_762x51_container.bundle",
+        "shaders",
+        "cubemaps"
+      ]
+    },
+    {
+      "key": "Weapons_Tavor7/muzzle_tavor7_762x51_stds.bundle",
+      "dependencyKeys": [
+        "assets/systems/effects/smoke.bundle",
+        "shaders",
+        "cubemaps"
+      ]
+    },
+    {
+      "key": "Weapons_Tavor7/weapon_iwi_tavor7_762x51_container.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle"
+      ]
+    }
+  ]
+}

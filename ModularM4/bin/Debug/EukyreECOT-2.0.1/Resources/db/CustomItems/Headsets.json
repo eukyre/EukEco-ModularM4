@@ -1,0 +1,215 @@
+{
+  "687306eb2a08d5fbb14e420f": {
+    "itemTplToClone": "5e4d34ca86f774264f758330",
+    "parentId": "5645bcb74bdc2ded0b8b4578",
+    "handbookParentId": "5b5f6f3c86f774094242ef87",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Clothing/Headsets/razor_coyote.bundle",
+        "rcid": ""
+      },
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [
+        "5a16b9fffcdbcb0176308b34",
+        "66b5f6a28ca68c6461709ed8",
+        "66b5f69ea7f72d197e70bcdb",
+        "5c06c6a80db834001b735491",
+        "59e7708286f7742cbd762753",
+        "5b4327aa5acfc400175496e0",
+        "618aef6d0a5a59657e5f55ee",
+        "60b52e5bc7d8103275739d67",
+        "5d96141523f0ea1b7f2aacab"
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Walker's Razor Digital headset (Coyote Brown)",
+        "shortName": "Razor",
+        "description": "The Razor electronic ear muffs feature an ultra low-profile design and a rubberized coating for added durability and comfort, also providing optimal hearing protection. Manufactured by Walker's."
+      }
+    },
+    "addtoInventorySlots": [
+      "Earpiece"
+    ],
+    "fleaPriceRoubles": 110600,
+    "handbookPriceRoubles": 35100,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 3
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 3
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 3
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 3
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 3
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 3
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "masterySections": []
+  },
+  "687306ed80a6d21e454051a0": {
+    "itemTplToClone": "5e4d34ca86f774264f758330",
+    "parentId": "5645bcb74bdc2ded0b8b4578",
+    "handbookParentId": "5b5f6f3c86f774094242ef87",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Clothing/Headsets/razor_mc.bundle",
+        "rcid": ""
+      },
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [
+        "5a16b9fffcdbcb0176308b34",
+        "66b5f6a28ca68c6461709ed8",
+        "66b5f69ea7f72d197e70bcdb",
+        "5c06c6a80db834001b735491",
+        "59e7708286f7742cbd762753",
+        "5b4327aa5acfc400175496e0",
+        "618aef6d0a5a59657e5f55ee",
+        "60b52e5bc7d8103275739d67",
+        "5d96141523f0ea1b7f2aacab"
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Walker's Razor Digital headset (Multicam)",
+        "shortName": "Razor",
+        "description": "The Razor electronic ear muffs feature an ultra low-profile design and a rubberized coating for added durability and comfort, also providing optimal hearing protection. Manufactured by Walker's."
+      }
+    },
+    "addtoInventorySlots": [
+      "Earpiece"
+    ],
+    "fleaPriceRoubles": 110600,
+    "handbookPriceRoubles": 35100,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 3
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 3
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 3
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 3
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 3
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 3
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "masterySections": []
+  },
+  "687306f01fea767c8f3d41ed": {
+    "itemTplToClone": "5e4d34ca86f774264f758330",
+    "parentId": "5645bcb74bdc2ded0b8b4578",
+    "handbookParentId": "5b5f6f3c86f774094242ef87",
+    "overrideProperties": {
+      "ExaminedByDefault": false,
+      "Prefab": {
+        "path": "Clothing/Headsets/razor_donut.bundle",
+        "rcid": ""
+      },
+      "ConflictingItems": [
+        "5a16b9fffcdbcb0176308b34",
+        "66b5f6a28ca68c6461709ed8",
+        "66b5f69ea7f72d197e70bcdb",
+        "5c06c6a80db834001b735491",
+        "59e7708286f7742cbd762753",
+        "5b4327aa5acfc400175496e0",
+        "618aef6d0a5a59657e5f55ee",
+        "60b52e5bc7d8103275739d67",
+        "5d96141523f0ea1b7f2aacab"
+      ],
+      "CanSellOnRagfair": true,
+      "BackgroundColor": "violet",
+      "Distortion": 0.11,
+      "CompressorAttack": 33,
+      "HighpassFreq": 200,
+      "HighpassResonance": 2,
+      "LowpassFreq": 21000
+    },
+    "locales": {
+      "en": {
+        "name": "Walker's Razor Digital headset (Special)",
+        "shortName": "Razor",
+        "description": "The Razor electronic ear muffs feature an ultra low-profile design and a rubberized coating for added durability and comfort, also providing optimal hearing protection. This particular pair has been modified to have slightly better compression with less distortion, as well as being painted in a vibrant color scheme. Manufactured by Walker's."
+      }
+    },
+    "addtoInventorySlots": [
+      "Earpiece"
+    ],
+    "fleaPriceRoubles": 150600,
+    "handbookPriceRoubles": 75600,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 3
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 3
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 3
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 3
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 3
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 3
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "masterySections": []
+  }
+}

@@ -1,0 +1,30 @@
+﻿{
+  "6af50b34b3501e5e7420753e": {
+    "itemTplToClone": "55d4b9964bdc2d1d4e8b456e",
+    "parentId": "55818a684bdc2ddd698b456d",
+    "handbookParentId": "5b5f761f86f774094242f1a1",
+    "overrideProperties": {
+      "Slots": [],
+      "addtoItemBlacklist": true,
+      "CanSellOnRagfair": false,
+      "Weight": 0,
+      "Ergonomics": 0
+    },
+    "locales": {
+      "en": {
+        "name": "Expander Pistol Grip",
+        "shortName": "GRIP",
+        "description": "y o u  s h o u l d n ' t  b e  h e r e ."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": false,
+    "fleaPriceRoubles": 1,
+    "handbookPriceRoubles": 1,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [],
+    "traders": {}
+  }
+}

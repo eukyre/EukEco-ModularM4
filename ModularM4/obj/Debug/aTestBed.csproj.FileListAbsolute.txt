@@ -1,0 +1,28 @@
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\bin\Debug\    aTestBed-2.0.1\Resources\bundles.json
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\bin\Debug\    aTestBed-2.0.1\Resources\cab_manifest.json
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\bin\Debug\    aTestBed-2.0.1\Resources\db\CustomItems\Optics.json
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\bin\Debug\    aTestBed-2.0.1\Resources\modpaths.json
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\bin\Debug\    aTestBed-2.0.1\aTestBed.staticwebassets.endpoints.json
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\bin\Debug\    aTestBed-2.0.1\aTestBed.deps.json
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\bin\Debug\    aTestBed-2.0.1\aTestBed.dll
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\bin\Debug\    aTestBed-2.0.1\aTestBed.pdb
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\obj\Debug\aTestBed.csproj.AssemblyReference.cache
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\obj\Debug\rpswa.dswa.cache.json
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\obj\Debug\aTestBed.GeneratedMSBuildEditorConfig.editorconfig
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\obj\Debug\aTestBed.AssemblyInfoInputs.cache
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\obj\Debug\aTestBed.AssemblyInfo.cs
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\obj\Debug\aTestBed.csproj.CoreCompileInputs.cache
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\obj\Debug\rjimswa.dswa.cache.json
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\obj\Debug\rjsmrazor.dswa.cache.json
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\obj\Debug\rjsmcshtml.dswa.cache.json
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\obj\Debug\scopedcss\bundle\aTestBed.styles.css
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\obj\Debug\staticwebassets.build.json
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\obj\Debug\staticwebassets.build.json.cache
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\obj\Debug\staticwebassets.development.json
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\obj\Debug\staticwebassets.build.endpoints.json
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\obj\Debug\swae.build.ex.cache
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\obj\Debug\aTestBed.dll
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\obj\Debug\refint\aTestBed.dll
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\obj\Debug\aTestBed.pdb
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\obj\Debug\ref\aTestBed.dll
+F:\Games\SPT4.1\ModdingFolder\aTestBed\aTestBed\bin\Debug\    aTestBed-2.0.1\Resources\db\CustomItems\JankFix.json

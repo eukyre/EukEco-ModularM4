@@ -1,0 +1,407 @@
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\bundles.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomAchievements\Achievements\FNX_Kills.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomAchievements\Locales\en.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomAssortSchemes\CustomAssortSchemes.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomBotLoadouts\bossKnight.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomItems\1-Weapon556Krink.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomItems\1-WeaponFNX.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomItems\1-WeaponGlock22.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomItems\1-WeaponMP540.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomItems\1-WeaponP320.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomItems\1-WeaponUMP40.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomItems\Ammo.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomItems\AmmoBoxes.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomItems\Attachments.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomItems\Barrels.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomItems\Barters.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomItems\Foregrips.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomItems\GasBlocks.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomItems\Handguards.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomItems\Headsets.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomItems\ironSights.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomItems\Mags.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomItems\Mounts.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomItems\PistolGrips.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomItems\Recievers.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomItems\Stocks.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomItems\Suppressors.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomLocales\en.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\CustomWeaponPresets\presets.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\Resources\db\HideoutRecipes\recipes.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\EukyreECOT.staticwebassets.endpoints.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\EukyreECOT.deps.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\EukyreECOT.dll
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-0.0.1\EukyreECOT.pdb
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\obj\Debug\EukyreECOT.csproj.AssemblyReference.cache
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\obj\Debug\rpswa.dswa.cache.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\obj\Debug\EukyreECOT.GeneratedMSBuildEditorConfig.editorconfig
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\obj\Debug\EukyreECOT.AssemblyInfoInputs.cache
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\obj\Debug\EukyreECOT.AssemblyInfo.cs
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\obj\Debug\EukyreECOT.csproj.CoreCompileInputs.cache
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\obj\Debug\rjimswa.dswa.cache.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\obj\Debug\rjsmrazor.dswa.cache.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\obj\Debug\rjsmcshtml.dswa.cache.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\obj\Debug\scopedcss\bundle\EukyreECOT.styles.css
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\obj\Debug\staticwebassets.build.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\obj\Debug\staticwebassets.build.json.cache
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\obj\Debug\staticwebassets.development.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\obj\Debug\staticwebassets.build.endpoints.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\obj\Debug\EukyreECOT.dll
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\obj\Debug\refint\EukyreECOT.dll
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\obj\Debug\EukyreECOT.pdb
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\obj\Debug\ref\EukyreECOT.dll
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\bundles.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomAchievements\Achievements\FNX_Kills.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomAchievements\Locales\en.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomAssortSchemes\CustomAssortSchemes.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomBotLoadouts\bossKnight.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomItems\Ammo.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomItems\AmmoBoxes.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomItems\Barrels.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomItems\Barters.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomItems\Foregrips.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomItems\GasBlocks.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomItems\Handguards.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomItems\Headsets.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomItems\ironSights.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomItems\Mags.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomItems\Mounts.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomItems\PistolGrips.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomItems\Recievers.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomItems\Stocks.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomItems\Suppressors.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomLocales\en.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomWeaponPresets\presets.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\EukyreECOT.staticwebassets.endpoints.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\EukyreECOT.deps.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\EukyreECOT.dll
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\EukyreECOT.pdb
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomHideoutRecipes\recipes.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomItems\Lasers.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomItems\Optics.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomItems\Weapon556Krink.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomItems\WeaponFNX.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomItems\WeaponGlock22.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomItems\WeaponMP540.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\bin\Debug\EukyreECOT-1.3.0\Resources\db\CustomItems\WeaponUMP40.json
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\obj\Debug\swae.build.ex.cache
+F:\Games\SPT4.0\ModdingFolder\ECOT\EukyreECOT\obj\Debug\EukyreECOT.sourcelink.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\bundles.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomAchievements\Achievements\FNX_Kills.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomAchievements\Locales\en.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomAssortSchemes\CustomAssortSchemes.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomBotLoadouts\bossKnight.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomItems\Ammo.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomItems\AmmoBoxes.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomItems\Barrels.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomItems\Barters.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomItems\Foregrips.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomItems\GasBlocks.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomItems\Handguards.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomItems\Headsets.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomItems\IronSights.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomItems\Lasers.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomItems\Mags.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomItems\Mounts.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomItems\Optics.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomItems\PistolGrips.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomItems\Recievers.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomItems\Stocks.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomItems\Suppressors.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomItems\Weapon556Krink.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomItems\WeaponFNX.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomItems\WeaponGlock22.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomItems\WeaponHK337.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomItems\WeaponMP540.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomItems\WeaponUMP40.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomLocales\en.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\Resources\db\CustomWeaponPresets\presets.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\EukyreECOT.staticwebassets.endpoints.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\EukyreECOT.deps.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\EukyreECOT.dll
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.3\EukyreECOT.pdb
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\obj\Debug\EukyreECOT.csproj.AssemblyReference.cache
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\obj\Debug\rpswa.dswa.cache.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\obj\Debug\EukyreECOT.GeneratedMSBuildEditorConfig.editorconfig
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\obj\Debug\EukyreECOT.AssemblyInfoInputs.cache
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\obj\Debug\EukyreECOT.AssemblyInfo.cs
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\obj\Debug\EukyreECOT.csproj.CoreCompileInputs.cache
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\obj\Debug\EukyreECOT.sourcelink.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\obj\Debug\rjimswa.dswa.cache.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\obj\Debug\rjsmrazor.dswa.cache.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\obj\Debug\rjsmcshtml.dswa.cache.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\obj\Debug\scopedcss\bundle\EukyreECOT.styles.css
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\obj\Debug\staticwebassets.build.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\obj\Debug\staticwebassets.build.json.cache
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\obj\Debug\staticwebassets.development.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\obj\Debug\staticwebassets.build.endpoints.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\obj\Debug\swae.build.ex.cache
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\obj\Debug\EukyreECOT.dll
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\obj\Debug\refint\EukyreECOT.dll
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\obj\Debug\EukyreECOT.pdb
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\obj\Debug\ref\EukyreECOT.dll
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\bundles.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomAchievements\Achievements\FNX_Kills.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomAchievements\Locales\en.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomAssortSchemes\CustomAssortSchemes.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomBotLoadouts\bossknight.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomItems\Ammo.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomItems\AmmoBoxes.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomItems\Barrels.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomItems\Barters.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomItems\Foregrips.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomItems\GasBlocks.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomItems\Handguards.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomItems\Headsets.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomItems\IronSights.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomItems\Lasers.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomItems\Mags.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomItems\Mounts.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomItems\Optics.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomItems\PistolGrips.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomItems\Recievers.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomItems\Stocks.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomItems\Suppressors.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomItems\Weapon556Krink.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomItems\WeaponFNX.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomItems\WeaponGlock22.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomItems\WeaponHK337.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomItems\WeaponMP540.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomItems\WeaponUMP40.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomLocales\en.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomWeaponPresets\presets.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\EukyreECOT.staticwebassets.endpoints.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\EukyreECOT.deps.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\EukyreECOT.dll
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\EukyreECOT.pdb
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.4\Resources\db\CustomLocales\ru.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\bundles.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomAchievements\Achievements\FNX_Kills.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomAchievements\Locales\en.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomAssortSchemes\CustomAssortSchemes.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomBotLoadouts\bossknight.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomItems\Ammo.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomItems\AmmoBoxes.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomItems\Barrels.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomItems\Barters.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomItems\Foregrips.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomItems\GasBlocks.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomItems\Handguards.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomItems\Headsets.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomItems\IronSights.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomItems\Lasers.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomItems\Mags.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomItems\Mounts.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomItems\Optics.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomItems\PistolGrips.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomItems\Recievers.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomItems\Stocks.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomItems\Suppressors.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomItems\Weapon556Krink.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomItems\WeaponFNX.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomItems\WeaponGlock22.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomItems\WeaponHK337.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomItems\WeaponMP540.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomItems\WeaponUMP40.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomLocales\en.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomLocales\ru.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\Resources\db\CustomWeaponPresets\presets.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\EukyreECOT.staticwebassets.endpoints.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\EukyreECOT.deps.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\EukyreECOT.dll
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.5\EukyreECOT.pdb
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\bundles.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomAchievements\Achievements\FNX_Kills.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomAchievements\Locales\en.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomAssortSchemes\CustomAssortSchemes.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomBotLoadouts\bossknight.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Ammo.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\AmmoBoxes.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Barrels.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Barters.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Foregrips.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\GasBlocks.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Handguards.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Headsets.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\IronSights.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Lasers.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Mags.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Mounts.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Optics.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\PistolGrips.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Recievers.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Stocks.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Suppressors.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Weapon556Krink.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\WeaponFNX.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\WeaponGlock22.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\WeaponHK337.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\WeaponMP540.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\WeaponUMP40.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomLocales\en.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomLocales\ru.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomWeaponPresets\presets.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\EukyreECOT.staticwebassets.endpoints.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\EukyreECOT.deps.json
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\EukyreECOT.dll
+F:\Games\SPT4.0\ModdingFolder\Eukyre-Consortium\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\EukyreECOT.pdb
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\bundles.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomAchievements\Achievements\FNX_Kills.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomAchievements\Locales\en.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomAssortSchemes\CustomAssortSchemes.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomBotLoadouts\bossknight.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Ammo.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\AmmoBoxes.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Barrels.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Barters.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Foregrips.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\GasBlocks.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Handguards.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Headsets.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\IronSights.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Lasers.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Mags.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Mounts.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Optics.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\PistolGrips.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Recievers.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Stocks.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Suppressors.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\Weapon556Krink.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\WeaponFNX.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\WeaponGlock22.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\WeaponHK337.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\WeaponMP540.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomItems\WeaponUMP40.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomLocales\en.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomLocales\ru.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\Resources\db\CustomWeaponPresets\presets.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\EukyreECOT.staticwebassets.endpoints.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\EukyreECOT.deps.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\EukyreECOT.dll
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\EukyreECOT-1.3.6\EukyreECOT.pdb
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\obj\Debug\EukyreECOT.csproj.AssemblyReference.cache
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\obj\Debug\rpswa.dswa.cache.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\obj\Debug\EukyreECOT.GeneratedMSBuildEditorConfig.editorconfig
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\obj\Debug\EukyreECOT.AssemblyInfoInputs.cache
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\obj\Debug\EukyreECOT.AssemblyInfo.cs
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\obj\Debug\EukyreECOT.csproj.CoreCompileInputs.cache
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\obj\Debug\EukyreECOT.sourcelink.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\obj\Debug\rjimswa.dswa.cache.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\obj\Debug\rjsmrazor.dswa.cache.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\obj\Debug\rjsmcshtml.dswa.cache.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\obj\Debug\scopedcss\bundle\EukyreECOT.styles.css
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\obj\Debug\staticwebassets.build.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\obj\Debug\staticwebassets.build.json.cache
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\obj\Debug\staticwebassets.development.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\obj\Debug\staticwebassets.build.endpoints.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\obj\Debug\swae.build.ex.cache
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\obj\Debug\EukyreECOT.dll
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\obj\Debug\refint\EukyreECOT.dll
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\obj\Debug\EukyreECOT.pdb
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\obj\Debug\ref\EukyreECOT.dll
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\bundles.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomAchievements\Achievements\FNX_Kills.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomAchievements\Locales\en.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomAssortSchemes\CustomAssortSchemes.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomBotLoadouts\bossknight.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomItems\Ammo.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomItems\AmmoBoxes.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomItems\Barrels.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomItems\Barters.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomItems\Foregrips.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomItems\GasBlocks.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomItems\Handguards.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomItems\Headsets.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomItems\IronSights.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomItems\Lasers.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomItems\Mags.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomItems\Mounts.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomItems\Optics.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomItems\PistolGrips.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomItems\Recievers.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomItems\Stocks.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomItems\Suppressors.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomItems\Weapon556Krink.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomItems\WeaponFNX.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomItems\WeaponGlock22.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomItems\WeaponHK337.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomItems\WeaponMP540.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomItems\WeaponUMP40.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomLocales\en.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomLocales\ru.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\Resources\db\CustomWeaponPresets\presets.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\EukyreECOT.staticwebassets.endpoints.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\EukyreECOT.deps.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\EukyreECOT.dll
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-1.3.6\EukyreECOT.pdb
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\bundles.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomAchievements\Achievements\FNX_Kills.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomAchievements\Locales\en.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomAssortSchemes\CustomAssortSchemes.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomBotLoadouts\bossknight.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomItems\Ammo.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomItems\AmmoBoxes.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomItems\Barrels.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomItems\Barters.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomItems\Foregrips.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomItems\GasBlocks.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomItems\Handguards.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomItems\Headsets.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomItems\IronSights.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomItems\Lasers.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomItems\Mags.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomItems\Mounts.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomItems\Optics.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomItems\PistolGrips.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomItems\Recievers.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomItems\Stocks.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomItems\Suppressors.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomItems\Weapon556Krink.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomItems\WeaponFNX.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomItems\WeaponGlock22.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomItems\WeaponHK337.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomItems\WeaponMP540.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomItems\WeaponUMP40.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomLocales\en.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomLocales\ru.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\Resources\db\CustomWeaponPresets\presets.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\EukyreECOT.staticwebassets.endpoints.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\EukyreECOT.deps.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\EukyreECOT.dll
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.0\EukyreECOT.pdb
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\bundles.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomAchievements\Achievements\FNX_Kills.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomAchievements\Locales\en.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomAssortSchemes\CustomAssortSchemes.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomBotLoadouts\bossknight.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomItems\Ammo.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomItems\AmmoBoxes.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomItems\Barrels.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomItems\Barters.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomItems\Foregrips.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomItems\GasBlocks.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomItems\Handguards.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomItems\Headsets.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomItems\IronSights.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomItems\Lasers.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomItems\Mags.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomItems\Mounts.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomItems\Optics.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomItems\PistolGrips.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomItems\Recievers.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomItems\Stocks.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomItems\Suppressors.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomItems\Weapon556Krink.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomItems\WeaponFNX.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomItems\WeaponGlock22.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomItems\WeaponHK337.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomItems\WeaponMP540.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomItems\WeaponUMP40.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomLocales\en.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomLocales\ru.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\Resources\db\CustomWeaponPresets\presets.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\EukyreECOT.staticwebassets.endpoints.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\EukyreECOT.deps.json
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\EukyreECOT.dll
+F:\Games\SPT4.1\ModdingFolder\Eukyre-Consortium4.1\EukyreECOT\bin\Debug\    EukyreECOT-2.0.1\EukyreECOT.pdb
