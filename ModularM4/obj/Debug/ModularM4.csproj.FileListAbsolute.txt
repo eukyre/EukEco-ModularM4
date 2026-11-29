@@ -1,0 +1,29 @@
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\bin\Debug\    ModularM4-1.0.0\Resources\bundles.json
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\bin\Debug\    ModularM4-1.0.0\Resources\cab_manifest.json
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\bin\Debug\    ModularM4-1.0.0\Resources\db\CustomAssortSchemes\peacekeeper_assort.json
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\bin\Debug\    ModularM4-1.0.0\Resources\db\CustomItems\M4_base.json
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\bin\Debug\    ModularM4-1.0.0\Resources\modpaths.json
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\bin\Debug\    ModularM4-1.0.0\ModularM4.staticwebassets.endpoints.json
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\bin\Debug\    ModularM4-1.0.0\ModularM4.deps.json
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\bin\Debug\    ModularM4-1.0.0\ModularM4.dll
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\bin\Debug\    ModularM4-1.0.0\ModularM4.pdb
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\obj\Debug\ModularM4.csproj.AssemblyReference.cache
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\obj\Debug\rpswa.dswa.cache.json
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\obj\Debug\ModularM4.GeneratedMSBuildEditorConfig.editorconfig
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\obj\Debug\ModularM4.AssemblyInfoInputs.cache
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\obj\Debug\ModularM4.AssemblyInfo.cs
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\obj\Debug\ModularM4.csproj.CoreCompileInputs.cache
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\obj\Debug\ModularM4.sourcelink.json
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\obj\Debug\rjimswa.dswa.cache.json
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\obj\Debug\rjsmrazor.dswa.cache.json
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\obj\Debug\rjsmcshtml.dswa.cache.json
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\obj\Debug\scopedcss\bundle\ModularM4.styles.css
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\obj\Debug\staticwebassets.build.json
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\obj\Debug\staticwebassets.build.json.cache
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\obj\Debug\staticwebassets.development.json
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\obj\Debug\staticwebassets.build.endpoints.json
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\obj\Debug\swae.build.ex.cache
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\obj\Debug\ModularM4.dll
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\obj\Debug\refint\ModularM4.dll
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\obj\Debug\ModularM4.pdb
+C:\SPT 4.1\MOD_DEV\EukEco-ModularM4\ModularM4\obj\Debug\ref\ModularM4.dll

@@ -1,0 +1,793 @@
+{
+  "6b0a1d31a93d1860988de2d1": {
+    "itemTplToClone": "5447a9cd4bdc2dbd208b4567",
+    "parentId": "5447b5f14bdc2d61278b4567",
+    "handbookParentId": "5b5f78fc86f77409407a7f90",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Mods/M4_base/weapon_modular_m4_556_container.bundle",
+        "rcid": ""
+      },
+    "Slots": [
+      {
+        "_id": "55d354084bdc2d8c2f8b4568",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_lower",
+        "_parent": "5447a9cd4bdc2dbd208b4567",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "6b0a26c3a93d1860988de2d9"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": true
+      },
+      {
+        "_id": "67530a90d8f555dc210c7c36",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_selector",
+        "_parent": "5447a9cd4bdc2dbd208b4567",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "6b0a268aa93d1860988de2d7"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": true
+      },
+      {
+        "_id": "67530a90d8f555dc210c7c36",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_bolt",
+        "_parent": "5447a9cd4bdc2dbd208b4567",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "6b0a2600a93d1860988de2d3"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": true
+      },
+      {
+        "_id": "67530a90d8f555dc210c7c36",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_trigger",
+        "_parent": "5447a9cd4bdc2dbd208b4567",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "6b0a263ea93d1860988de2d5"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": true
+      },
+      {
+        "_id": "67530a90d8f555dc210c7c36",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_plate",
+        "_parent": "5447a9cd4bdc2dbd208b4567",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "6b0aabddb0bfcf7563f475d7"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": true
+      },
+      {
+        "_id": "55d354084bdc2d8c2f8b4568",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_pistol_grip",
+        "_parent": "5447a9cd4bdc2dbd208b4567",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "5c0e2ff6d174af02a1659d4a",
+                "5a33e75ac4a2826c6e06d759",
+                "55d4b9964bdc2d1d4e8b456e",
+                "571659bb2459771fb2755a12",
+                "602e71bd53a60014f9705bfa",
+                "6113c3586c780c1e710c90bc",
+                "6113cc78d3a39d50044c065a",
+                "6113cce3d92c473c770200c7",
+                "5cc9bcaed7f00c011c04e179",
+                "5bb20e18d4351e00320205d5",
+                "5bb20e0ed4351e3bac1212dc",
+                "6193dcd0f8ee7e52e4210a28",
+                "5d025cc1d7ad1a53845279ef",
+                "5c6d7b3d2e221600114c9b7d",
+                "57c55efc2459772d2c6271e7",
+                "57af48872459771f0b2ebf11",
+                "57c55f092459772d291a8463",
+                "57c55f112459772d28133310",
+                "57c55f172459772d27602381",
+                "5a339805c4a2826c6e06d73d",
+                "55802f5d4bdc2dac148b458f",
+                "5d15cf3bd7ad1a67e71518b2",
+                "59db3a1d86f77429e05b4e92",
+                "5fbcbd6c187fea44d52eda14",
+                "59db3acc86f7742a2c4ab912",
+                "59db3b0886f77429d72fb895",
+                "615d8faecabb9b7ad90f4d5d",
+                "5b07db875acfc40dc528a5f6",
+                "63f5feead259b42f0b4d6d0f",
+                "652911675ae2ae97b80fdf3c"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": true
+      },
+      {
+        "_id": "55d3555c4bdc2d962f8b4568",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_magazine",
+        "_parent": "5447a9cd4bdc2dbd208b4567",
+        "_props": {
+          "filters": [
+            {
+              "AnimationIndex": -1,
+              "Filter": [
+                "55d4887d4bdc2d962f8b4570",
+                "61840bedd92c473c77021635",
+                "61840d85568c120fdd2962a5",
+                "5c05413a0db834001c390617",
+                "5c6d450c2e221600114c997d",
+                "5c6d42cb2e2216000e69d7d1",
+                "59c1383d86f774290a37e0ca",
+                "5aaa5e60e5b5b000140293d6",
+                "5448c1d04bdc2dff2f8b4569",
+                "5aaa5dfee5b5b000140293d3",
+                "5d1340b3d7ad1a0b52682ed7",
+                "544a378f4bdc2d30388b4567",
+                "5d1340bdd7ad1a0e8d245aab",
+                "55802d5f4bdc2dac148b458e",
+                "5d1340cad7ad1a0b0b249869",
+                "6241c2c2117ad530666a5108",
+                "5c6592372e221600133e47d7",
+                "544a37c44bdc2d25388b4567",
+                "5c6d46132e221601da357d56",
+                "6761765f1f08ed5e8800b7a6"
+              ]
+            }
+          ]
+        },
+        "_proto": "55d30c394bdc2dae468b4577",
+        "_required": false
+      },
+      {
+        "_id": "55d5a2ec4bdc2d972f8b4575",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_reciever",
+        "_parent": "5447a9cd4bdc2dbd208b4567",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "5c0e2f26d174af02a9625114",
+                "55d355e64bdc2d962f8b4569",
+                "5d4405aaa4b9361e6a4e6bd3",
+                "5c07a8770db8340023300450",
+                "59bfe68886f7746004266202",
+                "63f5ed14534b2c3d5479a677"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": true
+      },
+      {
+        "_id": "55d5a3074bdc2d61338b4574",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_stock",
+        "_parent": "5447a9cd4bdc2dbd208b4567",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "5a33ca0fc4a282000d72292f",
+                "5c0faeddd174af02a962601f",
+                "5649be884bdc2d79388b4577",
+                "5d120a10d7ad1a4e1026ba85",
+                "5b0800175acfc400153aebd4",
+                "5947e98b86f774778f1448bc",
+                "5947eab886f77475961d96c5",
+                "602e3f1254072b51b239f713",
+                "5c793fb92e221644f31bfb64",
+                "5c793fc42e221600114ca25d",
+                "591aef7986f774139d495f03",
+                "591af10186f774139d495f0e",
+                "627254cc9c563e6e442c398f",
+                "638de3603a1a4031d8260b8c",
+                "6761777a1f08ed5e8800b7ac"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": true
+      },
+      {
+        "_id": "55d5a30f4bdc2d882f8b4574",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_charge",
+        "_parent": "5447a9cd4bdc2dbd208b4567",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "5c0faf68d174af02a96260b8",
+                "56ea7165d2720b6e518b4583",
+                "55d44fd14bdc2d962f8b456e",
+                "5ea16d4d5aad6446a939753d",
+                "5bb20dbcd4351e44f824c04e",
+                "6033749e88382f4fab3fd2c5",
+                "5b2240bf5acfc40dc528af69",
+                "5d44334ba4b9362b346d1948",
+                "5f633ff5c444ce7e3c30a006",
+                "651bf5617b3b552ef6712cb7"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": true
+      },
+      {
+        "_id": "67530a90d8f555dc210c7c36",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_charge_001",
+        "_parent": "5447a9cd4bdc2dbd208b4567",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "675307301f7c19a9780f2668"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": false
+      }
+    ]
+    },
+    "locales": {
+      "en": {
+        "name": "Colt M4A1 5.56x45 assault rifle",
+        "shortName": "M4A1",
+        "description": "The Colt M4A1 carbine is a fully automatic variant of the basic M4 Carbine and was primarily designed for special operations use. However, U.S. Special Operations Command (USSOCOM) was soon to adopt the M4A1 for almost all special operations units, followed later by general introduction of the M4A1 into service with the U.S. Army and Marine Corps."
+      }
+    },
+    "addtoInventorySlots": [
+      "FirstPrimaryWeapon",
+      "SecondPrimaryWeapon"
+    ],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "fleaPriceRoubles": 37462,
+    "handbookPriceRoubles": 23342,
+    "addtoTraders": false,
+    "masteries": true,
+    "addWeaponPreset": true,
+    "weaponPresets": [
+      {
+        "_id": "6b0aacda39a0bc19447482b9",
+        "_type": "Preset",
+        "_changeWeaponName": false,
+        "_name": "modular m4",
+        "_parent": "6b0aacda39a0bc19447482ba",
+        "_items": [
+          {
+            "_id": "6b0aacda39a0bc19447482ba",
+            "_tpl": "6b0a1d31a93d1860988de2d1",
+            "upd": {
+              "Repairable": {
+                "Durability": 100,
+                "MaxDurability": 100
+              },
+              "FireMode": {
+                "FireMode": "single"
+              }
+            }
+          },
+          {
+            "_id": "6b0aacd739a0bc1944748282",
+            "_tpl": "6b0a26c3a93d1860988de2d9",
+            "parentId": "6b0aacda39a0bc19447482ba",
+            "slotId": "mod_lower"
+          },
+          {
+            "_id": "6b0aacd739a0bc1944748283",
+            "_tpl": "6b0a268aa93d1860988de2d7",
+            "parentId": "6b0aacda39a0bc19447482ba",
+            "slotId": "mod_selector"
+          },
+          {
+            "_id": "6b0aacd739a0bc1944748284",
+            "_tpl": "6b0a2600a93d1860988de2d3",
+            "parentId": "6b0aacda39a0bc19447482ba",
+            "slotId": "mod_bolt"
+          },
+          {
+            "_id": "6b0aacd739a0bc1944748285",
+            "_tpl": "6b0a263ea93d1860988de2d5",
+            "parentId": "6b0aacda39a0bc19447482ba",
+            "slotId": "mod_trigger"
+          },
+          {
+            "_id": "6b0aacd739a0bc1944748286",
+            "_tpl": "6b0aabddb0bfcf7563f475d7",
+            "parentId": "6b0aacda39a0bc19447482ba",
+            "slotId": "mod_plate"
+          },
+          {
+            "_id": "6b0aacd739a0bc1944748287",
+            "_tpl": "55d4b9964bdc2d1d4e8b456e",
+            "parentId": "6b0aacda39a0bc19447482ba",
+            "slotId": "mod_pistol_grip"
+          },
+          {
+            "_id": "6b0aacd739a0bc1944748288",
+            "_tpl": "55d4887d4bdc2d962f8b4570",
+            "parentId": "6b0aacda39a0bc19447482ba",
+            "slotId": "mod_magazine"
+          },
+          {
+            "_id": "6b0aacd739a0bc1944748289",
+            "_tpl": "55d355e64bdc2d962f8b4569",
+            "parentId": "6b0aacda39a0bc19447482ba",
+            "slotId": "mod_reciever"
+          },
+          {
+            "_id": "6b0aacd739a0bc194474828a",
+            "_tpl": "5649be884bdc2d79388b4577",
+            "parentId": "6b0aacda39a0bc19447482ba",
+            "slotId": "mod_stock"
+          },
+          {
+            "_id": "6b0aacd739a0bc194474828b",
+            "_tpl": "55d44fd14bdc2d962f8b456e",
+            "parentId": "6b0aacda39a0bc19447482ba",
+            "slotId": "mod_charge"
+          },
+          {
+            "_id": "6b0aacd739a0bc194474828c",
+            "_tpl": "55d3632e4bdc2d972f8b4569",
+            "parentId": "6b0aacd739a0bc1944748289",
+            "slotId": "mod_barrel"
+          },
+          {
+            "_id": "6b0aacd739a0bc194474828d",
+            "_tpl": "5ae30db85acfc408fb139a05",
+            "parentId": "6b0aacd739a0bc1944748289",
+            "slotId": "mod_handguard"
+          },
+          {
+            "_id": "6b0aacd739a0bc194474828e",
+            "_tpl": "55d5f46a4bdc2d1b198b4567",
+            "parentId": "6b0aacd739a0bc1944748289",
+            "slotId": "mod_sight_rear",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "6b0aacd739a0bc194474828f",
+            "_tpl": "55d4ae6c4bdc2d8b2f8b456e",
+            "parentId": "6b0aacd739a0bc194474828a",
+            "slotId": "mod_stock_000"
+          },
+          {
+            "_id": "6b0aacd739a0bc1944748290",
+            "_tpl": "544a38634bdc2d58388b4568",
+            "parentId": "6b0aacd739a0bc194474828c",
+            "slotId": "mod_muzzle"
+          },
+          {
+            "_id": "6b0aacd739a0bc1944748291",
+            "_tpl": "5ae30e795acfc408fb139a0b",
+            "parentId": "6b0aacd739a0bc194474828c",
+            "slotId": "mod_gas_block"
+          },
+          {
+            "_id": "6b0aacd739a0bc1944748292",
+            "_tpl": "637f57a68d137b27f70c4968",
+            "parentId": "6b0aacd739a0bc194474828d",
+            "slotId": "mod_handguard"
+          }
+        ],
+        "_encyclopedia": "6b0a1d31a93d1860988de2d1"
+      }
+    ],
+    "traders": {
+      "MECHANIC": {
+        "6b0a1d31a93d1860988de2d2": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99,
+            "BuyRestrictionMax": 3
+          },
+          "barters": [
+            {
+              "count": 34482,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    },
+    "staticLootContainers": [],
+    "masterySections": [
+      {
+        "Level2": 1600,
+        "Level3": 2000,
+        "Name": "M4",
+        "Templates": [
+          "6b0a1d31a93d1860988de2d1"
+        ]
+      }
+    ]
+  },
+  "6b0a2600a93d1860988de2d3": {
+    "itemTplToClone": "673cb4054ff4aa8f86076f4a",
+    "parentId": "55818a6f4bdc2db9688b456b",
+    "handbookParentId": "5b5f764186f77447ec5d7714",
+    "overrideProperties": {
+    "Prefab": {
+        "path": "Mods/M4_base/colt_m4a1_bolt.bundle",
+        "rcid": ""
+    },
+    "Slots": [
+    ]
+    },
+    "locales": {
+    "en": {
+        "name": "Colt M4A1 5.56x45 bolt assembly",
+        "shortName": "M4A1",
+        "description": "A 5.56x45 bolt assembly for the Colt M4A1 assault rifle."
+    }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+    "mod_handguard"
+    ],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 200052,
+    "handbookPriceRoubles": 13421,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [
+    {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+    },
+    {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+    },
+    {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+    },
+    {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+    }
+    ],
+    "traders": {
+    "PRAPOR": {
+        "6b0a2600a93d1860988de2d4": {
+        "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 2
+        },
+        "barters": [
+            {
+            "count": 25231,
+            "_tpl": "MONEY_ROUBLES"
+            }
+        ]
+        }
+    }
+    }
+  },
+  "6b0a263ea93d1860988de2d5": {
+    "itemTplToClone": "5e81c6a2ac2bb513793cdc7f",
+    "parentId": "5a74651486f7744e73386dd1",
+    "handbookParentId": "5b5f74cc86f77447ec5d770a",
+    "overrideProperties": {
+    "Prefab": {
+        "path": "Mods/M4_base/colt_m4a1_trigger.bundle",
+        "rcid": ""
+    },
+    "Slots": [
+    ]
+    },
+    "locales": {
+    "en": {
+        "name": "Colt M4A1 5.56x45 trigger assembly",
+        "shortName": "M4A1",
+        "description": "A 5.56x45 trigger assembly for the Colt M4A1 assault rifle."
+    }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+    "mod_handguard"
+    ],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 200052,
+    "handbookPriceRoubles": 13421,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [
+    {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+    },
+    {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+    },
+    {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+    },
+    {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+    }
+    ],
+    "traders": {
+    "PRAPOR": {
+        "6b0a263ea93d1860988de2d6": {
+        "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 2
+        },
+        "barters": [
+            {
+            "count": 25231,
+            "_tpl": "MONEY_ROUBLES"
+            }
+        ]
+        }
+    }
+    }
+  },
+  "6b0a268aa93d1860988de2d7": {
+    "itemTplToClone": "5e81c6a2ac2bb513793cdc7f",
+    "parentId": "5a74651486f7744e73386dd1",
+    "handbookParentId": "5b5f74cc86f77447ec5d770a",
+    "overrideProperties": {
+    "Prefab": {
+        "path": "Mods/M4_base/colt_m4a1_selector.bundle",
+        "rcid": ""
+    },
+    "Slots": [
+    ]
+    },
+    "locales": {
+    "en": {
+        "name": "Colt M4A1 5.56x45 selector assembly",
+        "shortName": "M4A1",
+        "description": "A 5.56x45 selector assembly for the Colt M4A1 assault rifle."
+    }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+    "mod_handguard"
+    ],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 200052,
+    "handbookPriceRoubles": 13421,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [
+    {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+    },
+    {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+    },
+    {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+    },
+    {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+    }
+    ],
+    "traders": {
+    "PRAPOR": {
+        "6b0a268aa93d1860988de2d8": {
+        "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 2
+        },
+        "barters": [
+            {
+            "count": 25231,
+            "_tpl": "MONEY_ROUBLES"
+            }
+        ]
+        }
+    }
+    }
+  },
+  "6b0a26c3a93d1860988de2d9": {
+    "itemTplToClone": "55d355e64bdc2d962f8b4569",
+    "parentId": "55818a304bdc2db5418b457d",
+    "handbookParentId": "5b5f764186f77447ec5d7714",
+    "overrideProperties": {
+    "Prefab": {
+        "path": "Mods/M4_base/colt_m4_lower.bundle",
+        "rcid": ""
+    },
+    "Slots": [
+    ]
+    },
+    "locales": {
+    "en": {
+        "name": "Colt M4A1 5.56x45 lower receiver",
+        "shortName": "M4A1",
+        "description": "A 5.56x45 lower receiver for the Colt M4A1 assault rifle."
+    }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+    ],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 200052,
+    "handbookPriceRoubles": 13421,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [
+    {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+    },
+    {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+    },
+    {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+    },
+    {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+    }
+    ],
+    "traders": {
+    "PRAPOR": {
+        "6b0a26c3a93d1860988de2da": {
+        "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 2
+        },
+        "barters": [
+            {
+            "count": 25231,
+            "_tpl": "MONEY_ROUBLES"
+            }
+        ]
+        }
+    }
+    }
+  },
+  "6b0aabddb0bfcf7563f475d7": {
+    "itemTplToClone": "55d355e64bdc2d962f8b4569",
+    "parentId": "55818a304bdc2db5418b457d",
+    "handbookParentId": "5b5f764186f77447ec5d7714",
+    "overrideProperties": {
+    "Prefab": {
+        "path": "Mods/M4_base/colt_m16a2_buffer_plate.bundle",
+        "rcid": ""
+    },
+    "Slots": [
+    ]
+    },
+    "locales": {
+    "en": {
+        "name": "Colt M16A2 5.56x45 Buffer plate",
+        "shortName": "M16A2",
+        "description": "A 5.56x45 buffer plate for the Colt M16A2 assault rifle."
+    }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+    ],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 200052,
+    "handbookPriceRoubles": 13421,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [
+    {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+    },
+    {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+    },
+    {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+    },
+    {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+    }
+    ],
+    "traders": {
+    "PRAPOR": {
+        "6b0aabddb0bfcf7563f475d6": {
+        "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 2
+        },
+        "barters": [
+            {
+            "count": 25231,
+            "_tpl": "MONEY_ROUBLES"
+            }
+        ]
+        }
+    }
+    }
+  }
+}
